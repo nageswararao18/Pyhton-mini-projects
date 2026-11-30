@@ -1,7 +1,7 @@
 print("Contact Manager")
 contacts = {}
 while True:
-    print("1.add contact")
+    print("1.Add contact")
     print("2.view contact")
     print("3.search contact")
     print("4.delete contact")
